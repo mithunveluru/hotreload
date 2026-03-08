@@ -1,18 +1,18 @@
 # hotreload
 
-A production-grade hot-reload CLI for Go projects. Watches a directory,
-rebuilds on change, restarts the server — handling real-world edge cases
-like editor quirks, stubborn processes, and crash loops.
+hotreload is a small CLI tool for Go projects that automatically reloads your server when files change.
+
+It watches a directory, rebuilds the project whenever code is updated, and restarts the running process. The goal is to make development smoother while still handling real world issues like editor save behavior, stuck processes, and repeated crashes.
 
 ## Quick Start
 
 ```bash
-# Build the CLI
+# build the CLI
 make build
 
-# Run the included demo server with hot reload
+# run the demo server with hot reload enabled
 make run-demo
 
-# In another terminal, edit testserver/main.go and save — the server
-# restarts automatically within ~500ms.
+# open another terminal and edit testserver/main.go
+# once you save the file, the server restarts automatically in about 500ms
 curl http://localhost:8080/
