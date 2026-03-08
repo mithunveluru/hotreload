@@ -3,4 +3,3 @@ bin/
 *.test
 *.out
 .DS_Store
-remove_comments.py
